@@ -1,0 +1,104 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+*.venv
+.env
+.venv
+*.egg-info/
+*.egg
+*.log
+*.sqlite3
+.DS_Store
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+.history/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node.js
+node_modules/
+.npm/
+.npmrc
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build outputs
+dist/
+build/
+coverage/
+
+# Environment variables
+.env*
+
+# Logs
+*.log
+logs/
+
+# System files
+Thumbs.db
+Desktop.ini
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env*
+
+# Backend
+backend/__pycache__/
+backend/.env*
+backend/*.sqlite3
+backend/*.log
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.coverage
+backend/.DS_Store
+
+# Models
+models/__pycache__/
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.pt
+models/*.onnx
+models/*.log
+models/.DS_Store
+
+# Deploy
+/deploy/**/node_modules/
+/deploy/**/dist/
+/deploy/**/.env*
+/deploy/**/__pycache__/
+/deploy/**/.DS_Store
+
+# Nginx
+nginx/*.pid
+nginx/*.sock
+nginx/*.log
+nginx/.DS_Store
+
+# Misc
+*.swp
+*.swo
+*.bak
+*.tmp
+
+# Ignore screenshots
+screenshot.png
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+
+venv/
